@@ -1,0 +1,70 @@
+html {
+  background: #014775;
+  background-size: cover;
+  font-family: sans-serif;
+  text-align: center;
+  font-size: 10px;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex: 1;
+  min-height: 100vh;
+  align-items: center;
+}
+
+.clock {
+  width: 30rem;
+  height: 30rem;
+  border: 10px solid rgb(12, 12, 12);
+  border-radius: 50%;
+  margin: 50px auto;
+  position: relative;
+  padding: 3rem;
+  box-shadow:
+    0 0 0px 4px rgba(0,0,0,0.1),
+    inset 0 0 0 5px #EFEFEF,
+    inset 0 0 10px black,
+    0 0 10px rgba(0,0,0,0.2);
+}
+
+.clock-face {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform: translateY(-3px);
+}
+.smile {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 24px;
+  z-index: 10;
+}
+
+.hand {
+  width: 50%;
+  height: 6px;
+  background: rgb(6, 6, 6);
+  position: absolute;
+  top: 50%;
+  transform-origin: 100%; /*to put the pivot on the very right hand side*/
+  transform: rotate(90deg);/* to make all the hands pointing up and down */
+  transition: all 0.05s;/* transition timing */
+  transition-timing-function: ease-in-out;/*to make the transition smooth */
+}
+
+.hour-hand {
+  height: 8px;
+}
+
+.min-hand {
+  height: 6px;
+}
+
+.second-hand {
+  background: rgb(102, 0, 255);
+  height: 4px;
+}
